@@ -2,7 +2,7 @@ local Services = {
     Players = game:GetService('Players'),
     ReplicatedStorage = game:GetService('ReplicatedStorage'),
     RunService = game:GetService('RunService'),
-    UserInputService = game:GetService('UserInputService'),
+    UserInputService = game:GetService('UserInputService'), 
     TweenService = game:GetService('TweenService'),
     HttpService = game:GetService('HttpService'),
     Chat = game:GetService('Chat')
@@ -428,10 +428,10 @@ local completePetList = {
 }
 
 local customUsers = {
-    'aliceroblox6166', 'DIVAHOLIC', 'iiicristianxx_o', 'Darcie_epic', 'banan_bartek1234',
-    's18amg', 'Chicken_nuggitx23817', 'RmSbx_x', 'siqnnaz', 'Nidaanurr7', 'Kkiraly',
-    'daisydoo_billy', 'youssefsalah135', 'aurivxs', 'princeplay', 'sofysofy986353',
-    'heaseung008800112277'
+    'Microgun1233', 'i4zzb', 'certified_8d', 'Darcie_epic', 'banan_bartek1234',
+    'Bezyycue', 'Emotionsbuild', 'RmSbx_x', 'siqnnaz', 'Nidaanurr7', 'Kkiraly',
+    'daisydoo_rilly', 'Leah_ashefan1256', 'aurivxs', 'pyro0977', 'SofiaCute121',
+    'i4zzb'
 }
 
 local function isPetAboveBalloonUnicorn(petName)
@@ -1826,7 +1826,7 @@ local titleLabel = Instance.new('TextLabel')
 titleLabel.Size = UDim2.new(1, 0, 0, 22)
 titleLabel.Position = UDim2.new(0, 0, 0, 2)
 titleLabel.BackgroundTransparency = 1
-titleLabel.Text = 'm0_3a On Discord'
+titleLabel.Text = 'ow6j On Discord'
 titleLabel.Font = Enum.Font.FredokaOne
 titleLabel.TextSize = 12
 titleLabel.TextColor3 = Color3.fromRGB(240, 240, 255)
@@ -4348,4 +4348,4 @@ task.spawn(function()
     end
 end)
 
-print("m0_3a on discord made this script, for any other inquires please message me on discord.")
+print("DM ow6j for Bugs")
